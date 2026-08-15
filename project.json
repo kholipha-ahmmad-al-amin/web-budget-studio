@@ -1,0 +1,7 @@
+{
+  "name": "web-budget-studio",
+  "title": "Web Budget Studio",
+  "kind": "web",
+  "index": 7,
+  "description": "A functional browser based web budget studio project with interactive inputs and visible calculated results."
+}
